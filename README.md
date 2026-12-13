@@ -1,3 +1,4 @@
+
 # WordScope – Intelligent Article Keyword Analyzer
 
 WordScope is a professional web application that allows users to upload CSV files containing articles, extracts meaningful keywords using local NLP techniques, and visualizes them using an interactive Word Cloud.
@@ -64,3 +65,6 @@ This application is ready to be deployed to Firebase Hosting. Since Firebase CLI
    ```
 
 Your app will be deployed and a public Firebase URL will be provided!
+=======
+# wordscope
+>>>>>>> 4ae76e2b76512bcecdd93b89207b3501b9348d97
