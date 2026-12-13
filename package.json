@@ -1,0 +1,31 @@
+{
+  "name": "re-engineer",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/d3-cloud": "^1.2.9",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "clsx": "^2.1.1",
+    "d3-cloud": "^2.0.1",
+    "firebase": "^13.5.0",
+    "lodash": "^4.18.1",
+    "lucide-react": "^1.91.0",
+    "papaparse": "^5.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "react-wordcloud": "^1.2.7",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5"
+  }
+}
